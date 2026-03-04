@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #1e2a38;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.hero {
+    background-color: #3a5a78;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #ff914d;
+    color: white;
+    font-size: 16px;
+}
+
+.features {
+    padding: 40px 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+footer {
+    background-color: #1e2a38;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
